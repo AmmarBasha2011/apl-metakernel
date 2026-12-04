@@ -1,0 +1,20 @@
+{
+  "name": "metakernel",
+  "package": "metakernel",
+  "version": "1.0.0",
+  "title": "مكتبة metakernel — مكتبة metakernel للغة APL للغة APL",
+  "description": "مكتبة metakernel للغة APL. كلمات عربية للغة APL تلف حزمة metakernel.",
+  "entry": "metakernel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "metakernel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "metakernel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-metakernel"
+}
