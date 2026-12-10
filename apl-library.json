@@ -3,7 +3,7 @@
  "package": "metakernel",
  "version": "1.0.0",
  "title": "مكتبة metakernel للغة APL",
- "description": "مكتبة metakernel للغة APL. كلمات عربية للغة APL تلف حزمة metakernel.",
+ "description": "بناء نوى Jupyter مخصّصة بأسماء عربية: الأوامر السحرية والمحلّل.",
  "entry": "metakernel_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
